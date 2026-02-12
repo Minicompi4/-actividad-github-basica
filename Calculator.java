@@ -1,3 +1,4 @@
+// pequeño cambio
 // Calculator.java (rama feature/sub)
 public class Calculator {
  public static int add(int a, int b) { return a + b; }
